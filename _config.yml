@@ -1,0 +1,11 @@
+# Jekyll settings. GitHub Pages reads this file and builds the site with Jekyll.
+title: "Chloe's Closet | Chloe Copping"
+description: "Portfolio of Chloe Copping, a third-year student at John Abbott College focused on web programming and networking."
+author: "Chloe Copping"
+github_username: chloecopping
+linkedin: "https://www.linkedin.com/in/chloe-copping-3a1131380"
+
+# Files that are only for you, not for the website
+exclude:
+  - README.txt
+  - README.md

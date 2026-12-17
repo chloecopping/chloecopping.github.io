@@ -1,0 +1,30 @@
+# My projects. Jekyll reads this file and puts it into the Projects panel (the pink plaid mini).
+# To add a project, copy one block (from "- title:" down) and change the text.
+# video: paste a link to a short pitch video (YouTube, Google Drive, etc.). Leave it as "" to hide the button.
+
+- title: "Man Fairy"
+  course: "GAME PROGRAMMING ✦ FALL 2026"
+  team: "SOLO"
+  summary: "A fantasy action RPG for the browser. You stole an evil Man Fairy's wand, and now he's chasing you. Move with W A S D, swing the wand with Enter, and collect hidden pouches of fairy dust to power up your attacks. The Man Fairy hunts you down using A* pathfinding."
+  role: "Designed and built the whole game: the state machines, the player and enemy, the wand attack, fairy dust, the HUD and the pathfinding."
+  stack: ["JavaScript", "HTML Canvas", "A* pathfinding", "State machines", "OOP", "JSDoc", "GitHub Actions"]
+  repo: "https://github.com/chloecopping/GameProg-Final"
+  video: ""
+
+- title: "ThemedPC: Pokémon Battle Arena"
+  course: "PROGRAMMING III ✦ FALL 2025"
+  team: "TEAM OF 2"
+  summary: "A turn-based battle game for Windows with 17 Pokémon, 48 moves and all 18 types. You can fight, rest or run, edit any Pokémon's stats, and your wins and losses are saved between sessions. All of the game data is stored in CSV files."
+  role: "Designed the whole interface and built every window and button, plus some of the backend."
+  stack: ["C#", ".NET 9", "WPF", "OOP", "CSV data"]
+  repo: "https://github.com/chloecopping/PIII_Project_ThemedPC"
+  video: ""
+
+- title: "All Things Harry Potter"
+  course: "WEB PROGRAMMING I ✦ FALL 2025"
+  team: "SOLO"
+  summary: "A Harry Potter fan site with a landing page, a login page with form validation, and a character page that loads live data from the HP-API with instant search. The repo also holds my other Web I assignments, like a cookie clicker game and a shop page."
+  role: "Designed it in Figma and built everything."
+  stack: ["HTML", "CSS", "JavaScript", "jQuery", "REST API", "localStorage"]
+  repo: "https://github.com/chloecopping/Web-1-Project---All-things-about-Harry-Potter---Chloe-Copping"
+  video: ""

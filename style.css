@@ -1,0 +1,272 @@
+/* Chloe's Closet - styles */
+
+/* base reset */
+:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;font:14px system-ui,sans-serif}
+img{max-width:100%}
+[hidden]{display:none!important}
+
+/* Layout: one lacquered pink wardrobe centred on a sparkly lavender wall; doors swing open onto a hanging rail (sections) and a shelf (extras); clicking a piece opens its price-tag panel. */
+:root{
+  color-scheme: light;
+  --wall:#16052a;          /* midnight purple wall */
+  --wall-dot:#2c0b4f;      /* checkerboard square */
+  --text:#fbe6ff;          /* text on the dark wall */
+  --gloss:#ff1fa9;         /* hot pink lacquer */
+  --gloss-deep:#c4007f;
+  --baby:#a24bff;          /* electric purple */
+  --lime:#ffb3ec;          /* candy pink sticker */
+  --ink:#14061f;           /* near-black outlines */
+  --paper:#fdf0ff;
+  --chrome: linear-gradient(135deg,#ffffff 0%,#c9cdd8 22%,#f4f6fb 45%,#9aa1b3 62%,#eef0f6 80%,#b7bccb 100%);
+  --holo: linear-gradient(120deg,#ff5cc8,#c27bff 30%,#ff9be3 55%,#8a3dff 80%,#ff5cc8);
+  --display:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;
+  --body:"Nunito","Trebuchet MS",system-ui,sans-serif;
+  --pixel:"VT323","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{background:var(--wall)}
+body{
+  background:var(--wall);
+  background-image:radial-gradient(ellipse 70% 50% at 50% 18%,rgba(162,75,255,.38),transparent 70%),conic-gradient(var(--wall-dot) 25%,transparent 0 50%,var(--wall-dot) 0 75%,transparent 0);
+  background-size:100% 100%,48px 48px;
+  background-attachment:fixed,scroll;
+  color:var(--text);font-family:var(--body);font-size:16px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 48px;
+  overflow-x:hidden;
+}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px dashed var(--gloss-deep);outline-offset:4px;border-radius:8px}
+
+/* marquee strip */
+.ticker{
+  margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));
+  background:#000;color:var(--gloss);font-family:var(--pixel);font-size:22px;
+  white-space:nowrap;overflow:hidden;padding-block:4px;border-bottom:3px solid var(--baby);
+}
+.ticker span{display:inline-block;padding-left:100%;animation:tick 26s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+
+header.hello{max-width:980px;margin:28px auto 18px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.hello h1{
+  font-family:var(--display);font-weight:400;font-size:clamp(40px,8vw,76px);line-height:.95;margin:0;
+  color:var(--gloss);
+  text-shadow:1px 1px 0 #d4008a,2px 2px 0 #b8007a,3px 3px 0 #9c006a,4px 4px 0 #80005a,5px 5px 0 #6a1fc0,6px 6px 0 #5a17a6,0 14px 24px rgba(0,0,0,.55),0 0 34px rgba(255,31,169,.55);
+  text-wrap:balance;
+}
+.hello p{margin:0;max-width:34ch;font-weight:700}
+.hello .hint{font-family:var(--pixel);font-size:20px;color:var(--gloss);letter-spacing:.04em}
+.tag,.crown,.nav,.pill,.x,.panel{color:var(--ink)}
+
+/* the wardrobe */
+.wardrobe{max-width:980px;margin:0 auto;position:relative}
+.crown{
+  position:relative;z-index:3;margin:0 auto -6px;width:min(420px,80%);
+  background:var(--chrome);border:3px solid var(--ink);border-radius:999px;
+  text-align:center;font-family:var(--display);font-size:clamp(22px,4vw,32px);padding:6px 16px;
+  box-shadow:0 4px 0 var(--ink);
+}
+.crown small{display:block;font-family:var(--pixel);font-size:18px;margin-top:-4px;letter-spacing:.08em}
+.frame{
+  position:relative;border:4px solid var(--ink);border-radius:28px;
+  background:var(--gloss);padding:18px;
+  box-shadow:inset 0 0 0 6px var(--baby), 10px 10px 0 var(--baby), 0 0 40px rgba(255,31,169,.45);
+}
+.body{
+  position:relative;border-radius:16px;overflow:hidden;overflow:clip;perspective:1600px;
+  border:3px solid var(--ink);
+  background:radial-gradient(ellipse 60% 45% at 50% -5%,rgba(255,140,225,.5),transparent 70%),radial-gradient(ellipse at 50% 0%,#5a1a8f,#2a0b47 70%);
+}
+.body::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;box-shadow:inset 0 0 90px rgba(10,0,25,.7);border-radius:inherit}
+.motes{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.rail{box-shadow:0 0 14px rgba(255,140,225,.7)}
+/* cartoon motion: clothes drop onto the rail with squash and stretch, then swing when hovered */
+.open .piece{animation:drop .8s cubic-bezier(.3,1.5,.5,1) backwards}
+@keyframes drop{
+  0%{transform:translateY(-6px) scale(.97,1.05) rotate(-4deg)}
+  55%{transform:translateY(6px) scale(1.04,.95)}
+  75%{transform:translateY(-4px) scale(.97,1.04)}
+  100%{transform:none}
+}
+/* hanging clothes sway on their hook when you hover, or when the arrows land on them */
+.piece:hover,.piece.sway{animation:sway 1.6s ease-out}
+@keyframes sway{
+  0%{transform:rotate(0)}14%{transform:rotate(-7deg)}32%{transform:rotate(5deg)}
+  50%{transform:rotate(-3.2deg)}67%{transform:rotate(1.8deg)}83%{transform:rotate(-.8deg)}100%{transform:rotate(0)}
+}
+.tag{background:linear-gradient(#fff,var(--paper) 55%,#efd2ff)}
+/* rail + hangers */
+.rail-wrap{position:relative;padding:18px 54px 0}
+.rail{position:absolute;left:20px;right:20px;top:34px;height:12px;border-radius:8px;background:var(--chrome);border:2px solid var(--ink);z-index:1}
+.track{
+  position:relative;z-index:2;display:flex;gap:48px;overflow-x:auto;overflow-y:hidden;
+  padding:6px 28px 24px;scrollbar-width:none;
+}
+.track::-webkit-scrollbar{display:none}
+.piece{
+  flex:0 0 164px;position:relative;background:none;border:0;padding:0;
+  display:flex;flex-direction:column;align-items:center;
+  transform-origin:50% 26px;transition:transform .4s cubic-bezier(.3,1.6,.5,1);
+}
+.piece svg{width:100%;height:auto;aspect-ratio:164/230;display:block;overflow:visible}
+
+.piece:hover .tag,.piece.active .tag{background:var(--lime)}
+.tag{
+  margin-top:-6px;font-family:var(--pixel);font-size:20px;line-height:1;letter-spacing:.06em;
+  background:var(--paper);border:2px solid var(--ink);border-radius:6px 6px 6px 18px;padding:5px 10px 4px;
+  box-shadow:2px 2px 0 var(--ink);
+}
+.nav{
+  position:absolute;top:150px;z-index:4;width:40px;height:40px;border-radius:50%;
+  background:var(--chrome);border:3px solid var(--ink);font-family:var(--pixel);font-size:24px;line-height:1;
+  box-shadow:2px 2px 0 var(--ink);display:grid;place-items:center;
+}
+.nav.prev{left:8px}.nav.next{right:8px}
+.nav:active{transform:translate(2px,2px);box-shadow:none}
+
+/* shelf */
+.shelf{
+  position:relative;margin:4px 20px 18px;padding:14px 12px 10px;display:flex;flex-wrap:wrap;gap:12px 18px;
+  justify-content:center;align-items:end;border-bottom:12px solid transparent;
+}
+.shelf::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:var(--chrome);border:2px solid var(--ink);border-radius:4px}
+.acc{background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:4px;transition:transform .25s}
+.acc:hover,.acc:focus-visible{transform:translateY(-6px) rotate(3deg)}
+.acc svg{height:86px;width:auto;display:block}
+.acc .tag{margin-top:0;font-size:17px}
+
+/* doors */
+.door{
+  position:absolute;top:0;bottom:0;width:50%;z-index:6;border:0;padding:0;
+  background:linear-gradient(160deg,#ff6fd0,var(--gloss) 38%,#8a2be2);
+  transition:transform .9s cubic-bezier(.2,.75,.3,1.12),visibility 0s;
+  display:flex;align-items:center;justify-content:center;
+}
+.door.l{left:0;transform-origin:left center;border-right:2px solid var(--ink)}
+.door.r{right:0;transform-origin:right center;border-left:2px solid var(--ink)}
+.door .mirror{
+  width:62%;height:70%;border-radius:999px;border:3px solid var(--ink);background:var(--holo);
+  background-size:200% 200%;animation:holo 6s ease-in-out infinite;position:relative;
+  box-shadow:inset 0 0 0 6px rgba(255,255,255,.6);
+}
+.door .mirror::before{content:"";position:absolute;top:12%;left:20%;width:18%;height:40%;border-radius:999px;background:rgba(255,255,255,.75);transform:rotate(18deg)}
+@keyframes holo{50%{background-position:100% 100%}}
+.door .knob{position:absolute;top:50%;width:26px;height:26px;margin-top:-13px}
+.door.l .knob{right:12px}.door.r .knob{left:12px}
+.sticker{position:absolute;font-family:var(--pixel);font-size:18px;line-height:1;background:var(--lime);border:2px solid var(--ink);border-radius:999px;padding:6px 10px 4px;box-shadow:2px 2px 0 var(--ink);white-space:nowrap}
+.door.l .sticker{left:10%;bottom:9%;transform:rotate(-8deg)}
+.door.r .sticker{right:9%;top:9%;transform:rotate(7deg);background:var(--baby)}
+.open .door{transition:transform .9s cubic-bezier(.2,.75,.3,1.12),visibility 0s .9s}
+.open .door.l{transform:rotateY(-108deg);visibility:hidden}
+.open .door.r{transform:rotateY(108deg);visibility:hidden}
+.closet-ctl{display:flex;justify-content:center;margin-top:18px}
+.pill{
+  font-family:var(--pixel);font-size:20px;letter-spacing:.05em;background:var(--paper);
+  border:3px solid var(--ink);border-radius:999px;padding:6px 18px 4px;box-shadow:3px 3px 0 var(--ink);
+}
+.pill:active{transform:translate(2px,2px);box-shadow:none}
+
+/* the tag panel */
+.scrim{position:fixed;inset:0;z-index:20;background:rgba(58,31,92,.35);backdrop-filter:blur(3px)}
+.panel{
+  position:fixed;z-index:21;top:50%;left:50%;width:min(560px,calc(100vw - 32px));max-height:min(80vh,680px);
+  transform:translate(-50%,-50%);overflow:auto;background:var(--paper);border:4px solid var(--ink);
+  border-radius:22px 22px 22px 60px;box-shadow:10px 10px 0 var(--ink);
+  animation:pop .55s ease-out;
+}
+@keyframes pop{
+  0%{transform:translate(-50%,-40%) scale(.5,.3);opacity:0}
+  45%{transform:translate(-50%,-50%) scale(1.06,.94);opacity:1}
+  70%{transform:translate(-50%,-50%) scale(.97,1.03)}
+  100%{transform:translate(-50%,-50%) scale(1)}
+}
+.panel-head{
+  position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:var(--holo);border-bottom:3px solid var(--ink);padding:14px 18px;
+}
+.panel-head h2{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(26px,5vw,36px);line-height:1}
+.panel-head .size{font-family:var(--pixel);font-size:18px;display:block;letter-spacing:.06em}
+.x{width:38px;height:38px;flex:0 0 auto;border-radius:50%;border:3px solid var(--ink);background:var(--chrome);font-family:var(--pixel);font-size:22px;line-height:1}
+.panel-body{padding:18px 22px 24px;display:grid;gap:14px}
+.panel-body p{margin:0;max-width:62ch}
+.panel-body h3{margin:0;font-size:17px;font-weight:900}
+.card{border:2px solid var(--ink);border-radius:14px;padding:12px 14px;background:#fff;display:grid;gap:4px}
+.card .meta{font-family:var(--pixel);font-size:18px;color:var(--gloss-deep);letter-spacing:.04em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:700;font-size:14px;background:var(--baby)}
+.chip:nth-child(3n+2){background:var(--lime)}.chip:nth-child(3n){background:#ffc2e6}
+.meter{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;font-weight:700;font-size:14px}
+.meter .bar{height:14px;border:2px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden}
+.meter .bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--gloss),var(--gloss) 6px,var(--baby) 6px,var(--baby) 12px)}
+.phone-screen{font-family:var(--pixel);font-size:22px;background:#c9f5c0;border:3px solid var(--ink);border-radius:10px;padding:10px 14px;line-height:1.25}
+.copy{justify-self:start}
+.note{font-family:var(--pixel);font-size:18px;color:var(--gloss-deep)}
+.meta{font-family:var(--pixel);font-size:18px;color:var(--gloss-deep);letter-spacing:.04em}
+
+/* sparkles */
+.spark{position:fixed;z-index:0;pointer-events:none;color:#fff;font-size:22px;text-shadow:0 0 6px var(--gloss);animation:tw 2.8s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25;transform:scale(.6) rotate(30deg)}}
+main{position:relative;z-index:1}
+
+/* little contact buddy in the corner */
+.buddy{
+  position:fixed;z-index:15;border:0;background:none;padding:0;
+  right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(8px + env(safe-area-inset-bottom,0px));
+  display:flex;align-items:flex-end;gap:2px;
+}
+.buddy svg{width:160px;height:auto;display:block;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5));animation:bob 2.6s ease-in-out infinite}
+.buddy .bubble{
+  margin-bottom:150px;margin-right:-22px;font-family:var(--pixel);font-size:19px;line-height:1.05;color:var(--ink);
+  background:linear-gradient(#fff,var(--paper));border:3px solid var(--ink);border-radius:16px 16px 4px 16px;
+  padding:6px 10px 4px;box-shadow:3px 3px 0 var(--baby);white-space:nowrap;transform-origin:bottom right;
+  animation:nudge 4s ease-in-out infinite;
+}
+.buddy:hover svg{animation:hop .6s cubic-bezier(.3,1.6,.5,1)}
+.buddy .arm{transform-origin:94px 104px;animation:wave 1.6s ease-in-out infinite}
+.buddy .lids{transform:scaleY(0);transform-origin:80px 63px;animation:blink 4.5s infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes hop{0%{transform:scale(1)}30%{transform:scale(1.1,.88)}60%{transform:translateY(-14px) scale(.94,1.08)}100%{transform:none}}
+@keyframes wave{0%,100%{transform:rotate(0)}25%{transform:rotate(-18deg)}50%{transform:rotate(6deg)}75%{transform:rotate(-12deg)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(0)}95%{transform:scaleY(1)}}
+@keyframes nudge{0%,80%,100%{transform:none}86%{transform:rotate(-6deg) scale(1.06)}92%{transform:rotate(4deg)}}
+@media (max-width:640px){.buddy svg{width:104px}.buddy .bubble{margin-bottom:96px;margin-right:-14px;font-size:16px}}
+
+footer{max-width:980px;margin:28px auto 0;text-align:center;font-family:var(--pixel);font-size:19px;letter-spacing:.05em}
+footer .counter{display:inline-block;background:#000;color:var(--gloss);border:2px solid var(--baby);padding:2px 8px;border-radius:4px;margin-inline:4px}
+
+@media (max-width:640px){
+  .rail-wrap{padding:14px 44px 0}
+  .nav{width:34px;height:34px;font-size:20px;top:140px}
+  .nav.prev{left:4px}.nav.next{right:4px}
+  .frame{padding:10px;box-shadow:inset 0 0 0 4px var(--baby),6px 6px 0 var(--baby)}
+  .door .mirror{width:70%;height:56%}
+  .sticker{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+@media (max-width:640px){.track{gap:30px;padding-inline:16px}.piece{flex-basis:132px}}
+
+/* mini CD player: background music toggle */
+.music{
+  position:fixed;z-index:16;top:calc(44px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px));
+  display:flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border-radius:999px;
+  background:var(--chrome);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--baby);color:var(--ink);
+  font-family:var(--pixel);font-size:18px;letter-spacing:.04em;line-height:1;
+}
+.music:active{transform:translate(2px,2px);box-shadow:none}
+.music svg{width:34px;height:34px;display:block}
+.music.on svg{animation:spin 2.4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.music .eq{display:none;gap:2px;align-items:flex-end;height:14px}
+.music.on .eq{display:flex}
+.music .eq i{width:3px;background:var(--gloss);animation:eq .8s ease-in-out infinite}
+.music .eq i:nth-child(2){animation-delay:.2s}.music .eq i:nth-child(3){animation-delay:.4s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+@media (max-width:640px){.music{font-size:15px;padding:4px 10px 4px 4px}.music svg{width:28px;height:28px}}
+
+/* project cards: GitHub and video buttons */
+.card .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.card .links .pill,.panel a.pill{display:inline-block;text-decoration:none;font-size:15px}
