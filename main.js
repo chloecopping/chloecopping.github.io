@@ -110,7 +110,7 @@ const PIECES=[
 const ACCESSORIES=[
   {id:"contact",label:"FLIP PHONE",size:"GET IN TOUCH ✦ ENQUIRIES WELCOME",title:"Contact",
    svg:`<svg viewBox="0 0 60 100" aria-hidden="true"><rect x="8" y="4" width="44" height="44" rx="10" fill="#c7a6ff" stroke="${INK}" stroke-width="3"/><rect x="15" y="11" width="30" height="24" rx="3" fill="#c9f5c0" stroke="${INK}" stroke-width="2"/><rect x="8" y="50" width="44" height="46" rx="10" fill="#c7a6ff" stroke="${INK}" stroke-width="3"/><g fill="#fff" stroke="${INK}" stroke-width="1.5"><circle cx="20" cy="62" r="3.5"/><circle cx="30" cy="62" r="3.5"/><circle cx="40" cy="62" r="3.5"/><circle cx="20" cy="74" r="3.5"/><circle cx="30" cy="74" r="3.5"/><circle cx="40" cy="74" r="3.5"/><circle cx="20" cy="86" r="3.5"/><circle cx="30" cy="86" r="3.5"/><circle cx="40" cy="86" r="3.5"/></g><path d="M50 6 l6 -4" stroke="${INK}" stroke-width="3"/></svg>`,
-   html:`<div class="phone-screen">NEW MSG (1)<br>&gt; your.email@school.edu</div>
+   html:`<div class="phone-screen">NEW MSG (1)<br>&gt; chloecopping29@gmail.com</div>
          <button class="pill copy" id="copyEmail">copy email</button>
          <a class="pill" href="https://www.linkedin.com/in/chloe-copping-3a1131380" target="_blank" rel="noopener">connect on LinkedIn ↗</a>
          <a class="pill" href="https://github.com/chloecopping" target="_blank" rel="noopener">GitHub ↗</a>
