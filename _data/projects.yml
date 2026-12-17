@@ -1,6 +1,7 @@
 # My projects. Jekyll reads this file and puts it into the Projects panel (the pink plaid mini).
 # To add a project, copy one block (from "- title:" down) and change the text.
 # video: paste a link to a short pitch video (YouTube, Google Drive, etc.). Leave it as "" to hide the button.
+# repo: leave it as "" for projects without a public repo (the GitHub button is hidden).
 
 - title: "Man Fairy"
   course: "GAME PROGRAMMING ✦ FALL 2026"
@@ -9,6 +10,24 @@
   role: "Designed and built the whole game: the state machines, the player and enemy, the wand attack, fairy dust, the HUD and the pathfinding."
   stack: ["JavaScript", "HTML Canvas", "A* pathfinding", "State machines", "OOP", "JSDoc", "GitHub Actions"]
   repo: "https://github.com/chloecopping/GameProg-Final"
+  video: ""
+
+- title: "Active Portfolio"
+  course: "INNOVATION HUB ✦ FALL 2026 – ONGOING"
+  team: "TEAM PROJECT"
+  summary: "A platform where John Abbott College students can share their projects, built for the college through the Innovation Hub."
+  role: "Improving and building the Kotlin side of the app, and usually taking the lead in our group."
+  stack: ["Kotlin", "Jetpack Compose"]
+  repo: ""
+  video: ""
+
+- title: "Theatre Ticketing System"
+  course: "INNOVATION HUB ✦ WINTER 2026"
+  team: "TEAM PROJECT"
+  summary: "A ticketing system for John Abbott College's Theatre department, built through the Innovation Hub."
+  role: "Built the coupon and casting pages."
+  stack: ["React", "TypeScript", "MongoDB"]
+  repo: ""
   video: ""
 
 - title: "ThemedPC: Pokémon Battle Arena"

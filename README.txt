@@ -49,8 +49,8 @@ WHERE YOUR INFO GOES (search for these words with Ctrl+F)
 
   Contact (the little character in the corner opens this):
     id:"contact"
-    Change the email in TWO places: search  your.email@school.edu
-    (the phone screen, and the copy button). The LinkedIn and GitHub buttons are done.
+    Your email is in TWO places: search  chloecopping29@gmail.com
+    (the phone screen, and the copy button). Change both if it ever changes.
 
   For each section, only edit the text inside the html:`...` part.
     title:"..."   the big heading on the pop-up
@@ -63,8 +63,8 @@ WHERE YOUR INFO GOES (search for these words with Ctrl+F)
     a tag:    <span class="chip">Photoshop</span>   (put chips inside <div class="chips"> ... </div>)
     a link:   <a class="pill" href="https://example.com" target="_blank">my project</a>
 
-  STILL TO FILL IN: search for  ✎  (email, program name and years, Off Duty,
-  hackathons, resume link), then delete those notes.
+  STILL TO FILL IN: the pitch video links in _data/projects.yml (video: "").
+  Your CV is CoppingChloe-CV.pdf. To update it, replace that file with the new PDF (same name).
 
   Fun extras you can change:
     the scrolling banner at the top:   index.html, search  welcome to my closet

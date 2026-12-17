@@ -21,9 +21,9 @@ const PIECES=[
         <text x="82" y="144" text-anchor="middle" font-family="UnifrakturMaguntia,serif" font-size="12" fill="#e9c6e0">midnight</text>
         <path d="M46 152 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0" fill="none" stroke="#14061f" stroke-width="1.4"/>`,
    html:`<span class="meta">SHE / HER ✦ MONTREAL AREA, QC</span>
-         <p>I'm <b>Chloe</b>, a third-year student at <b>John Abbott College</b>, focused on <b>web programming</b> and <b>networking</b>. I'm driven to keep building my knowledge in the field, and one day to build a successful platform of my own.</p>
+         <p>I'm <b>Chloe</b>, a <b>Computer Science Technology</b> student at <b>John Abbott College</b>, graduating in 2027. Technology has been a big part of my life since I was a child, and it's what drives me to build a career in computer science and become a successful woman in STEM. I'm focused on <b>web programming</b> and <b>networking</b>, and I tend to take the lead in my school projects.</p>
          <p><b>What I'm looking for:</b> an internship (stage) in web development or networking, where I can build real products with a team and keep growing my skills.</p>
-         <div class="chips"><span class="chip">Web programming</span><span class="chip">Networking</span><span class="chip">Bilingual EN / FR</span><span class="chip">Agile teams</span></div>`},
+         <div class="chips"><span class="chip">Web programming</span><span class="chip">Networking</span><span class="chip">Bilingual EN / FR</span><span class="chip">Team leadership</span></div>`},
   {id:"school",label:"SCHOOLING",size:"SCHOOL UNIFORM SHIRT ✦ EDUCATION",title:"Schooling",
    svg:`<path d="M36 60 L64 50 L82 62 L100 50 L128 60 L148 110 L129 118 L122 106 V196 H42 V106 L35 118 L16 110 Z" fill="#faf8fc" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/>
         <path d="M148 110 L129 118 L126 110 L144 102 Z M16 110 L35 118 L38 110 L20 102 Z" fill="#ece8f1" stroke="#14061f" stroke-width="1.2"/>
@@ -36,10 +36,9 @@ const PIECES=[
         <circle cx="110" cy="100" r="4.5" fill="#e47fb4" stroke="#14061f" stroke-width="1"/><path d="M110 103 C107 101 107.6 98.4 110 99.8 C112.4 98.4 113 101 110 103Z" fill="#14061f"/>
         <g stroke="#d9dce6" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M50 120 L62 117"/><circle cx="63.5" cy="116.6" r="1.6"/></g>
         <path d="M42 186 Q60 192 82 186 Q104 192 122 186" fill="none" stroke="#b9aec4" stroke-width="1.2"/>`,
-   html:`<div class="card"><span class="meta">CURRENT ✦ YEAR 3</span><h3>John Abbott College (CEGEP)</h3><p>Third-year student focused on web programming and networking. Skills built here include Python, Kotlin, C#, JavaScript, TypeScript, Microsoft SQL Server, Linux, Git, Jira, and Agile / Scrum.</p></div>
-         <div class="card"><span class="meta">SECONDARY SCHOOL</span><h3>École secondaire du Chêne-Bleu</h3><p>High school, where I first worked with HTML, CSS, Adobe Photoshop and the Microsoft Office suite.</p></div>
-         <div class="chips"><span class="chip">Web programming</span><span class="chip">Networking</span><span class="chip">Databases</span><span class="chip">Software dev</span></div>
-         <p class="note">✎ add your program name and years</p>`},
+   html:`<div class="card"><span class="meta">AUG 2024 – PRESENT ✦ GRADUATING 2027</span><h3>Computer Science Technology, John Abbott College</h3><p>Sainte-Anne-de-Bellevue, QC. On the Dean's List in Fall 2024 and Winter 2025. Skills built here include Python, Kotlin, C#, JavaScript, TypeScript, React, MongoDB, SQL, Linux, Git, Jira and Agile / Scrum.</p><p><b>Activities:</b> Robotics (Fall 2024), where I helped design the project's website and built its video page, and Rotaract Charity (2024 – 2026), where I help organize fundraising events.</p></div>
+         <div class="card"><span class="meta">SEPT 2019 – JUNE 2024 ✦ D.E.S.</span><h3>École secondaire du Chêne-Bleu</h3><p>Pincourt, QC. Secondary school diploma (D.E.S.).</p><p><b>Activities:</b> Fab Lab IoT club.</p></div>
+         <div class="chips"><span class="chip">Web programming</span><span class="chip">Networking</span><span class="chip">Databases</span><span class="chip">Software development</span></div>`},
   {id:"projects",label:"PROJECTS",size:"PINK PLAID MINI ✦ STUDDED BELT",title:"Projects",
    svg:`<path d="M44 62 H120 L144 186 H20 Z" fill="url(#plaidPink)" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/>
         <path d="M58 76 L44 186 M70 76 L62 186 M82 76 L82 186 M94 76 L102 186 M106 76 L120 186" stroke="#14061f" stroke-width="1.3" opacity=".45"/>
@@ -63,12 +62,14 @@ const PIECES=[
         <g fill="#d9dce6" stroke="#14061f" stroke-width=".8"><circle cx="76" cy="90" r="2"/><circle cx="88" cy="90" r="2"/><circle cx="76" cy="104" r="2"/><circle cx="88" cy="104" r="2"/><circle cx="76" cy="118" r="2"/><circle cx="88" cy="118" r="2"/><circle cx="76" cy="132" r="2"/><circle cx="88" cy="132" r="2"/><circle cx="76" cy="146" r="2"/><circle cx="88" cy="146" r="2"/><circle cx="76" cy="160" r="2"/><circle cx="88" cy="160" r="2"/></g>
         <path d="M82 164 q-8 8 -5 18 M82 164 q8 8 5 18" fill="none" stroke="#f3eef3" stroke-width="1.6" stroke-linecap="round"/>
         <path d="M82 186 l3.5 4.5 -3.5 6 -3.5 -6z" fill="#c2124f" stroke="#14061f" stroke-width="1"/>`,
-   html:`<span class="meta">LANGUAGES</span>
-         <div class="chips"><span class="chip">Python</span><span class="chip">Kotlin</span><span class="chip">C#</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+   html:`<span class="meta">PROGRAMMING LANGUAGES</span>
+         <div class="chips"><span class="chip">Python</span><span class="chip">Kotlin</span><span class="chip">C#</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">SQL</span><span class="chip">Bash</span></div>
+         <span class="meta">FRAMEWORKS</span>
+         <div class="chips"><span class="chip">React</span><span class="chip">Jetpack Compose</span><span class="chip">WPF / .NET</span></div>
          <span class="meta">DATA &amp; SYSTEMS</span>
-         <div class="chips"><span class="chip">Microsoft SQL Server</span><span class="chip">Linux</span></div>
+         <div class="chips"><span class="chip">MongoDB</span><span class="chip">Microsoft SQL Server</span><span class="chip">Linux</span></div>
          <span class="meta">WORKFLOW</span>
-         <div class="chips"><span class="chip">Git</span><span class="chip">Jira</span><span class="chip">Agile</span><span class="chip">Scrum</span><span class="chip">Agile project management</span></div>
+         <div class="chips"><span class="chip">Git</span><span class="chip">Jira</span><span class="chip">Agile</span><span class="chip">Scrum</span><span class="chip">Working on existing codebases</span></div>
          <span class="meta">SPOKEN LANGUAGES</span>
          <div class="chips"><span class="chip">English</span><span class="chip">French</span></div>
          <span class="meta">CREATIVE &amp; OFFICE</span>
@@ -87,11 +88,12 @@ const PIECES=[
         <path d="M82 63 l-6 13 M82 63 l6 13" stroke="#e47fb4" stroke-width="2.4" stroke-linecap="round"/>
         <circle cx="82" cy="63" r="2.2" fill="#c2124f" stroke="#14061f" stroke-width=".8"/>
         <g fill="#d9dce6" stroke="#14061f" stroke-width="1"><rect x="44" y="52" width="8" height="10" rx="1.5"/><rect x="112" y="52" width="8" height="10" rx="1.5"/></g>`,
-   html:`<div class="card"><span class="meta">LINKEDIN LEARNING ✦ 2026</span><h3>Ace Your Remote Interviews: Tips for Virtual Candidates</h3><p>Madecraft and Brittany Hayles</p></div>
+   html:`<div class="card"><span class="meta">FALL 2024 ✦ WINTER 2025</span><h3>Dean's List, John Abbott College</h3><p>Two semesters on the Dean's List.</p></div>
+         <div class="card"><span class="meta">HACKATHON ✦ 2026</span><h3>Participant, JAC Hacks 2026</h3><p>An overnight, 24-hour coding challenge run by John Abbott College's Computer Science department, as part of Major League Hacking (MLH).</p></div>
+         <div class="card"><span class="meta">LINKEDIN LEARNING ✦ 2026</span><h3>Ace Your Remote Interviews: Tips for Virtual Candidates</h3><p>Madecraft and Brittany Hayles</p></div>
          <div class="card"><span class="meta">LINKEDIN LEARNING</span><h3>Mastering Common Interview Questions</h3></div>
          <div class="card"><span class="meta">LINKEDIN LEARNING</span><h3>How to Rock an Interview</h3></div>
-         <div class="card"><span class="meta">✎ HACKATHON / COMPETITION</span><h3>Add any hackathon, competition or award here</h3><p>Name, year and what you built or won. Delete this card if you don't have one.</p></div>
-         <div class="chips"><span class="chip">Interview preparation</span><span class="chip">Remote work</span></div>`},
+         <div class="chips"><span class="chip">Hackathons</span><span class="chip">Interview preparation</span><span class="chip">Remote work</span></div>`},
   {id:"hobbies",label:"EXPERIENCE",size:"RIPPED FISHNETS ✦ ARM WARMER",title:"Work Experience",
    svg:`<path d="M68 58 H92 L89 150 H71 Z" fill="url(#stripes)" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/>
         <path d="M71 150 H89 L90 158 H70 Z" fill="#14061f"/><ellipse cx="80" cy="134" rx="3.5" ry="5" fill="#2a1838" stroke="#14061f" stroke-width="1"/>
@@ -103,9 +105,9 @@ const PIECES=[
         <rect x="101" y="58" width="22" height="11" fill="#14061f"/><path d="M101 69 a2.75 2.75 0 0 0 5.5 0 a2.75 2.75 0 0 0 5.5 0 a2.75 2.75 0 0 0 5.5 0 a2.75 2.75 0 0 0 5.5 0" fill="#14061f"/>
         <path d="M52 63 q-5 -4 -7 1 q2 4 7 -1 q5 -4 7 1 q-2 4 -7 -1z M112 63 q-5 -4 -7 1 q2 4 7 -1 q5 -4 7 1 q-2 4 -7 -1z" fill="#e47fb4"/>
         <g transform="translate(52 86) scale(1)"><circle r="3.6" fill="#14061f"/><rect x="-2.2" y="2" width="4.4" height="2.6" rx=".6" fill="#14061f"/><circle cx="-1.3" cy="-.2" r=".9" fill="#e9e1ef"/><circle cx="1.3" cy="-.2" r=".9" fill="#e9e1ef"/></g><g transform="translate(53 130) scale(0.9)"><circle r="3.6" fill="#14061f"/><rect x="-2.2" y="2" width="4.4" height="2.6" rx=".6" fill="#14061f"/><circle cx="-1.3" cy="-.2" r=".9" fill="#e9e1ef"/><circle cx="1.3" cy="-.2" r=".9" fill="#e9e1ef"/></g><g transform="translate(54 170) scale(0.8)"><circle r="3.6" fill="#14061f"/><rect x="-2.2" y="2" width="4.4" height="2.6" rx=".6" fill="#14061f"/><circle cx="-1.3" cy="-.2" r=".9" fill="#e9e1ef"/><circle cx="1.3" cy="-.2" r=".9" fill="#e9e1ef"/></g><g transform="translate(113 112) scale(1)"><circle r="3.6" fill="#14061f"/><rect x="-2.2" y="2" width="4.4" height="2.6" rx=".6" fill="#14061f"/><circle cx="-1.3" cy="-.2" r=".9" fill="#e9e1ef"/><circle cx="1.3" cy="-.2" r=".9" fill="#e9e1ef"/></g><g transform="translate(112 158) scale(0.85)"><circle r="3.6" fill="#14061f"/><rect x="-2.2" y="2" width="4.4" height="2.6" rx=".6" fill="#14061f"/><circle cx="-1.3" cy="-.2" r=".9" fill="#e9e1ef"/><circle cx="1.3" cy="-.2" r=".9" fill="#e9e1ef"/></g>`,
-   html:`<div class="card"><span class="meta">AUG 2026 – PRESENT ✦ PART-TIME</span><h3>Team Member, Poulet Rouge</h3><p>L'Île-Perrot, QC. Food preparation, cashiering and customer service in a fast-paced restaurant, serving customers in English and French and coordinating with the team.</p></div>
-         <div class="card"><span class="meta">JAN – FEB 2025 ✦ SEASONAL</span><h3>Textbook Making, John Abbott College Printing Services</h3><p>Punched, coiled and bound stacks of paper to produce textbooks for the college.</p></div>
-         <div class="chips"><span class="chip">Customer service</span><span class="chip">Team coordination</span><span class="chip">Bilingual communication</span><span class="chip">Working under pressure</span></div>`}
+   html:`<div class="card"><span class="meta">AUG 2026 – PRESENT ✦ PART-TIME</span><h3>Team Member, Poulet Rouge</h3><p>L'Île-Perrot, QC. I prepare custom meals in a fast-paced restaurant that's focused on great customer service. I serve over 50 customers a day in English and French, answering questions and resolving issues quickly, as part of a team of 5 to 6.</p></div>
+         <div class="card"><span class="meta">JAN – FEB 2025 ✦ SEASONAL</span><h3>Textbook Making, John Abbott Printing Services</h3><p>Sainte-Anne-de-Bellevue, QC. I bound, coiled and hole-punched over 20 textbooks a day, working both on my own and with the team.</p></div>
+         <div class="chips"><span class="chip">Customer service</span><span class="chip">Teamwork</span><span class="chip">Bilingual communication</span><span class="chip">Working under pressure</span></div>`}
 ];
 const ACCESSORIES=[
   {id:"contact",label:"FLIP PHONE",size:"GET IN TOUCH ✦ ENQUIRIES WELCOME",title:"Contact",
@@ -113,23 +115,23 @@ const ACCESSORIES=[
    html:`<div class="phone-screen">NEW MSG (1)<br>&gt; chloecopping29@gmail.com</div>
          <button class="pill copy" id="copyEmail">copy email</button>
          <a class="pill" href="https://www.linkedin.com/in/chloe-copping-3a1131380" target="_blank" rel="noopener">connect on LinkedIn ↗</a>
-         <a class="pill" href="https://github.com/chloecopping" target="_blank" rel="noopener">GitHub ↗</a>
-         <p class="note">✎ add your email above (it appears twice)</p>`},
+         <a class="pill" href="https://github.com/chloecopping" target="_blank" rel="noopener">GitHub ↗</a>`},
   {id:"playlist",label:"OFF DUTY",size:"BURNED ✦ HOBBIES + COMMUNITY",title:"Off Duty",
    svg:`<svg viewBox="0 0 90 90" aria-hidden="true"><defs><linearGradient id="cd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1f0"/><stop offset=".35" stop-color="#c9f0ff"/><stop offset=".65" stop-color="#e5d4ff"/><stop offset="1" stop-color="#fff6c9"/></linearGradient></defs><circle cx="45" cy="45" r="40" fill="url(#cd)" stroke="${INK}" stroke-width="3"/><circle cx="45" cy="45" r="12" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="45" cy="45" r="4" fill="#e9dcff" stroke="${INK}" stroke-width="2"/><path d="M24 30 Q30 20 42 18" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`,
    html:`<p>Outside of school and work, here's what keeps me creative and involved.</p>
-         <div class="card"><span class="meta">✎ HOBBY</span><h3>Something creative you do</h3><p>For example drawing, editing videos in Premiere Pro, sewing or photography. One or two sentences.</p></div>
-         <div class="card"><span class="meta">✎ VOLUNTEERING / COMMUNITY</span><h3>Where you've helped out</h3><p>A club, event, team or cause, what you did, and when.</p></div>
-         <div class="card"><span class="meta">✎ LEADERSHIP</span><h3>A time you led or organized something</h3><p>For example a school team, a group project or an event.</p></div>
-         <p class="note">✎ replace these three examples with your own (the guidelines ask for this)</p>`},
+         <div class="card"><span class="meta">VOLUNTEERING ✦ FALL 2025</span><h3>Volunteer, Starlight event (Rotaract)</h3><p>We built themed rooms and handed out candy to children with disabilities who couldn't take part in Halloween.</p></div>
+         <div class="card"><span class="meta">COMMUNITY ✦ 2024 – 2026</span><h3>Rotaract Charity</h3><p>I help organize fundraising events.</p></div>
+         <div class="card"><span class="meta">LEADERSHIP</span><h3>Taking the lead in team projects</h3><p>In group projects, like the Innovation Hub's Active Portfolio app, I usually take on the leadership role.</p></div>
+         <div class="card"><span class="meta">HOBBIES</span><h3>Reading, cooking and drawing</h3></div>
+         <div class="chips"><span class="chip">Reading</span><span class="chip">Cooking</span><span class="chip">Drawing</span></div>`},
   {id:"resume",label:"RESUME",size:"BAGUETTE ✦ HOLDS ESSENTIALS",title:"Resume",
    svg:`<svg viewBox="0 0 110 80" aria-hidden="true"><path d="M30 30 Q55 -6 80 30" fill="none" stroke="#e3e6ee" stroke-width="4" stroke-dasharray="6 3"/><rect x="6" y="28" width="98" height="46" rx="14" fill="#ff1fa9" stroke="${INK}" stroke-width="3"/><path d="M6 46 H104" stroke="${INK}" stroke-width="2" stroke-dasharray="4 4"/><rect x="46" y="40" width="18" height="12" rx="3" fill="#e3e6ee" stroke="${INK}" stroke-width="2"/></svg>`,
-   html:`<div class="card"><span class="meta">EDUCATION</span><h3>John Abbott College, 3rd year</h3><p>École secondaire du Chêne-Bleu</p></div>
-         <div class="card"><span class="meta">WORK</span><h3>Team Member, Poulet Rouge (2026 – present)</h3><p>Textbook Making, John Abbott College Printing Services (2025)</p></div>
-         <div class="card"><span class="meta">STACK</span><h3>Python, Kotlin, C#, JS / TS, SQL Server, Linux, Git, Jira</h3></div>
-         <div class="card"><span class="meta">PROJECTS</span><h3>Man Fairy game (JavaScript), Pokémon battle game (C# / WPF), Harry Potter site (JavaScript)</h3></div>
-         <div class="card"><span class="meta">CERTIFICATIONS</span><h3>3 LinkedIn Learning certificates</h3></div>
-         <p class="note">✎ link your full PDF resume here</p>`}
+   html:`<a class="pill" href="CoppingChloe-CV.pdf" target="_blank" rel="noopener">download my CV (PDF) ↗</a>
+         <div class="card"><span class="meta">EDUCATION</span><h3>Computer Science Technology, John Abbott College (2024 – 2027)</h3><p>D.E.S., École secondaire du Chêne-Bleu (2019 – 2024)</p></div>
+         <div class="card"><span class="meta">WORK</span><h3>Team Member, Poulet Rouge (2026 – present)</h3><p>Textbook Making, John Abbott Printing Services (2025)</p></div>
+         <div class="card"><span class="meta">PROJECTS</span><h3>Innovation Hub: Active Portfolio (Kotlin) and Theatre Ticketing System (React)</h3><p>Man Fairy (JavaScript), Pokémon battle game (C# / WPF), Harry Potter site (JavaScript)</p></div>
+         <div class="card"><span class="meta">STACK</span><h3>Python, Kotlin, C#, JS / TS, React, MongoDB, SQL, Linux, Git</h3></div>
+         <div class="card"><span class="meta">ACHIEVEMENTS</span><h3>Dean's List (Fall 2024, Winter 2025) · JAC Hacks 2026 · 3 LinkedIn Learning certificates</h3></div>`}
 ];
 /* Projects come from _data/projects.yml. Jekyll (GitHub Pages) writes them into index.html as JSON,
    and this builds the cards for the Projects panel. */
@@ -148,7 +150,7 @@ const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&g
       <p>${esc(x.summary)}</p>
       <p><b>My part:</b> ${esc(x.role)}</p>
       <div class="chips">${(x.stack||[]).map(t=>`<span class="chip">${esc(t)}</span>`).join("")}</div>
-      <div class="links"><a class="pill" href="${esc(x.repo)}" target="_blank" rel="noopener">view the code on GitHub ↗</a>${x.video?`<a class="pill" href="${esc(x.video)}" target="_blank" rel="noopener">▶ watch the pitch</a>`:""}</div>
+      ${x.repo||x.video?`<div class="links">${x.repo?`<a class="pill" href="${esc(x.repo)}" target="_blank" rel="noopener">view the code on GitHub ↗</a>`:""}${x.video?`<a class="pill" href="${esc(x.video)}" target="_blank" rel="noopener">▶ watch the pitch</a>`:""}</div>`:""}
     </div>`).join("");
 })();
 
@@ -199,7 +201,7 @@ function openPanel(id){
   if(location.hash!=="#"+id) history.replaceState(null,"","#"+id);
   const c=document.getElementById("copyEmail");
   if(c) c.onclick=()=>{
-    const t="your.email@school.edu";
+    const t="chloecopping29@gmail.com";
     navigator.clipboard.writeText(t).then(()=>c.textContent="copied ✦").catch(()=>{
       const r=document.createRange();r.selectNodeContents(document.querySelector(".phone-screen"));
       const s=getSelection();s.removeAllRanges();s.addRange(r);c.textContent="selected, press ctrl+c";
