@@ -116,7 +116,7 @@ const ACCESSORIES=[
          <button class="pill copy" id="copyEmail">copy email</button>
          <a class="pill" href="https://www.linkedin.com/in/chloe-copping-3a1131380" target="_blank" rel="noopener">connect on LinkedIn ↗</a>
          <a class="pill" href="https://github.com/chloecopping" target="_blank" rel="noopener">GitHub ↗</a>`},
-  {id:"playlist",label:"OFF DUTY",size:"BURNED ✦ HOBBIES + COMMUNITY",title:"Off Duty",
+  {id:"playlist",label:"HOBBIES",size:"BURNED ✦ HOBBIES + COMMUNITY",title:"Hobbies & Community",
    svg:`<svg viewBox="0 0 90 90" aria-hidden="true"><defs><linearGradient id="cd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1f0"/><stop offset=".35" stop-color="#c9f0ff"/><stop offset=".65" stop-color="#e5d4ff"/><stop offset="1" stop-color="#fff6c9"/></linearGradient></defs><circle cx="45" cy="45" r="40" fill="url(#cd)" stroke="${INK}" stroke-width="3"/><circle cx="45" cy="45" r="12" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="45" cy="45" r="4" fill="#e9dcff" stroke="${INK}" stroke-width="2"/><path d="M24 30 Q30 20 42 18" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`,
    html:`<p>Outside of school and work, here's what keeps me creative and involved.</p>
          <div class="card"><span class="meta">VOLUNTEERING ✦ FALL 2025</span><h3>Volunteer, Starlight event (Rotaract)</h3><p>We built themed rooms and handed out candy to children with disabilities who couldn't take part in Halloween.</p></div>

@@ -44,7 +44,7 @@ WHERE YOUR INFO GOES (search for these words with Ctrl+F)
     id:"hobbies"   Work Experience    (fishnets)
 
   Shelf items:
-    id:"playlist"  Off Duty           (the mix CD) - hobbies, volunteering, leadership
+    id:"playlist"  Hobbies            (the mix CD) - hobbies, volunteering, leadership
     id:"resume"    Resume             (the mini bag)
 
   Contact (the little character in the corner opens this):
